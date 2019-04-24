@@ -33,11 +33,12 @@
 | column name | Data Type | Details |
 |-------------|-----------|---------|
 |     `id`    |  integer  | not null, primary key |
-|  `photo_id` | integer   | not null, foreign key |
-|  `user_id`  | integer   | not null, foreign key | 
+|  `photo_id` | integer   | not null, indexed, foreign key |
+|  `user_id`  | integer   | not null, indexed, foreign key | 
 
 * `user_id` references `users`
 * `photo_id` references `photos`
+* index on `[user_id, photo_id], unique: true`
 
 ### `Follows`
 
