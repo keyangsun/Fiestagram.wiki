@@ -1,1 +1,1 @@
-Welcome to the Siestagram- wiki!
+Welcome to the Siestagram wiki!
