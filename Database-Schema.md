@@ -56,7 +56,9 @@
 
 | column name | Data Type | Details |
 |-------------|-----------|---------|
+|     `id`    |  integer  | not null, primary key |
 |  `user_id`  | integer   | not null, indexed, foreign key | 
-
+| `location`  | string    |  | 
+| `caption`   | text      |  |  
 
 * `user_id` references `users`
