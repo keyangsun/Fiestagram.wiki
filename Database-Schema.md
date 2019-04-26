@@ -23,6 +23,8 @@
 |  `photo_id` | integer   | not null, foreign key |
 |`parent_commment_id`| integer| foreign key |
 |  `content`  | text      | not null | 
+| `created_at` | datetime | not null | 
+| `updated_at` | datetime | not null |
 
 * `user_id` references `users`
 * `photo_id` references `photos`
@@ -35,6 +37,8 @@
 |     `id`    |  integer  | not null, primary key |
 |  `photo_id` | integer   | not null, indexed, foreign key |
 |  `user_id`  | integer   | not null, indexed, foreign key | 
+| `created_at` | datetime | not null | 
+| `updated_at` | datetime | not null |
 
 * `user_id` references `users`
 * `photo_id` references `photos`
@@ -47,6 +51,8 @@
 |     `id`    |  integer  | not null, primary key |
 |  `user_id`  | integer   | not null, indexed, foreign key | 
 |`follower_id`|  integer  | not null, indexed, foreign key | 
+| `created_at` | datetime | not null | 
+| `updated_at` | datetime | not null |
 
 * `user_id` references `users`
 * `follower_id` references `users`
@@ -60,6 +66,8 @@
 |     `id`    |  integer  | not null, primary key |
 |  `user_id`  | integer   | not null, indexed, foreign key | 
 | `location`  | string    |  | 
-| `caption`   | text      |  |  
+| `caption`   | text      |  | 
+| `created_at` | datetime | not null | 
+| `updated_at` | datetime | not null | 
 
 * `user_id` references `users`
