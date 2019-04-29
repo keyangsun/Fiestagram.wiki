@@ -5,6 +5,7 @@ Siestagram is an Instagram clone; it's a social media platform that allows users
 * Create sign in, sign out, and sign up functionalities
 * Restrict main features from signed out users
 * A demo account is available to try out the site
+* A user can edit his/her bio or email
 ### 3. Posts/Images (05/03/2019, 2 days)
 * Users can post images with captions 
 * Posts populate a user's profile
