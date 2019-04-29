@@ -8,14 +8,21 @@ Components organization:
 A variable component is render depending on following defined routes: 
 * `/`
 * `/signin`
-  * `sessionForm`
+  * `SessionForm`
 * `/signup`
-  * `sessionForm`
+  * `SessionForm`
 * `/feed`
   * `PostIndex`
     * `PostIndexItems`
 * `/users/:userId`
+  * `UserIndex`
+    * `UserProfileHeader`
+    * `UserIndexItems`
 * `/users/:userId/edit`
+  * `UserForm`
 * `/posts/new`
+  * `PostForm`
 * `/posts/:postId`
+  * `PostShow` - Modal
 * `/posts/:postId/edit`
+  * `PostForm` 
