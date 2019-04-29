@@ -5,12 +5,16 @@
       1: { 
        id: 1,
        username: "John Smith", 
+       email: "j_smith2019@gmail.com",
+       bio: "My passions are sleeping and nap",
        postIds: [1, 2, 3],
        followerIds: [2, 4]     
       },
       2: {
        id: 2, 
-       username: "Jane Doe"
+       username: "Jane Doe",
+       email: "plain_jane04@hotmail.com",
+       bio: "I really enjoy short walks to my bed", 
        postIds: [4, 5],
        followerIds: [1, 5]
       }
