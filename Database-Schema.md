@@ -71,3 +71,4 @@
 | `updated_at` | datetime | not null | 
 
 * `user_id` references `users`
+* index on `user_id`
