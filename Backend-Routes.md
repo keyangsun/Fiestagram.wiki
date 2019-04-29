@@ -5,6 +5,7 @@
 ### `users`
 * `GET /api/users`  
 * `POST /api/users` - sign up
+* `PATCH /api/users/:id` - editing user bio or email
 ### `session`
 * `POST /api/session` - sign in
 * `DELETE /api/session` - sign out
