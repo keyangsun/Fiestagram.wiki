@@ -20,14 +20,14 @@
 |-------------|-----------|---------|
 |     `id`    |  integer  | not null, primary key |
 |  `user_id`  | integer   | not null, foreign key | 
-|  `photo_id` | integer   | not null, foreign key |
+|  `post_id` | integer   | not null, foreign key |
 |`parent_commment_id`| integer| foreign key |
 |  `content`  | text      | not null | 
 | `created_at` | datetime | not null | 
 | `updated_at` | datetime | not null |
 
 * `user_id` references `users`
-* `photo_id` references `photos`
+* `post_id` references `posts`
 * `parent_comment_id` references `comments` 
 
 ### `Likes`
@@ -35,13 +35,13 @@
 | column name | Data Type | Details |
 |-------------|-----------|---------|
 |     `id`    |  integer  | not null, primary key |
-|  `photo_id` | integer   | not null, indexed, foreign key |
+|  `post_id` | integer   | not null, indexed, foreign key |
 |  `user_id`  | integer   | not null, indexed, foreign key | 
 | `created_at` | datetime | not null | 
 | `updated_at` | datetime | not null |
 
 * `user_id` references `users`
-* `photo_id` references `photos`
+* `post_id` references `posts`
 * index on `[user_id, photo_id], unique: true`
 
 ### `Follows`
@@ -59,7 +59,7 @@
 * index on `[user_id, follower_id], unique: true`
 * index on `user_id`
 
-### `Photos`
+### `Posts`
 
 | column name | Data Type | Details |
 |-------------|-----------|---------|
