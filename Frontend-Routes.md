@@ -4,6 +4,7 @@ Components organization:
     * `NavBar`
     * (variable component)
     * `footer`
+
 A variable component is render depending on following defined routes: 
 * `/`
 * `/signin`
