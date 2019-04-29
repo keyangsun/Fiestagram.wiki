@@ -3,27 +3,26 @@
 
 ## API Endpoints
 ### `users`
-* `GET /api/users`
-* `POST /api/users`
+* `GET /api/users`  
+* `POST /api/users` - sign up
 ### `session`
-* `POST /api/session`
-* `DELETE /api/session`
+* `POST /api/session` - sign in
+* `DELETE /api/session` - sign out
 ### `posts`
-* `GET /api/posts`
-* `GET /api/posts/:id`
-* `POST /api/posts`
-* `PATCH /api/posts/:id`
-* `DELETE /api/posts/:id`
+* `GET /api/posts` 
+* `GET /api/posts/:id` - fetching a single post
+* `POST /api/posts` - creating a new post
+* `PATCH /api/posts/:id` - editing an existing post
+* `DELETE /api/posts/:id` - deleting an existing post (also deletes associated comments and likes)
 ### `comments`
 * `GET /api/comments`
-* `GET /api/comments/:id`
-* `POST /api/posts/:post_id/comments`
-* `PATCH /api/comments/:id`
-* `DELETE /api/comments/:id`
+* `GET /api/comments/:id` - fetching a single comment
+* `POST /api/posts/:post_id/comments` - creating a new comment on an existing post
+* `DELETE /api/comments/:id` - deleting a comment
 ### `likes`
-* `POST /api/posts/:post_id/likes`
-* `DELETE /api/likes/:id`
-### `followings`
-* `POST`
-* `DELETE /api/followings/:id`
+* `POST /api/posts/:post_id/likes` - like a post
+* `DELETE /api/likes/:id` - unlike a post
+### `follows`
+* `POST /api/users/:user_id/follows` - follows another user
+* `DELETE /api/follows/:id` - unfollows a user
 
