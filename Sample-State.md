@@ -31,7 +31,7 @@
       12: {
       },
     }
-    photos: {
+    posts: {
       10: {
       },
       11: {
@@ -45,7 +45,7 @@
   },
   errors: {
     login: ["Invalid Credentials"],
-    chirpForm: ["Caption body cannot be blank"],
+    postForm: ["Caption body cannot be blank"],
   },
   session: { currentUserId: 3 }
 }
