@@ -1,4 +1,4 @@
-Siestagram is an Instagram clone; it's a social media platform that allows users to share posts, which others can like and comment. Users can also follow other users.  
+Fiestagram is an Instagram clone; it's a social media platform that allows users to share posts, which others can like and comment. Users can also follow other users.  
 
 ### 1. Hosting on Heroku (04/30/2019)
 ### 2. User sign up, sign in, and guest/demo sign in (05/01/2019, 2 days)
