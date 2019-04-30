@@ -22,7 +22,7 @@
 * `DELETE /api/comments/:id` - deleting a comment
 ### `likes`
 * `POST /api/posts/:post_id/likes` - like a post
-* `DELETE /api/posts/:post_id/likes/:id` - unlike a post
+* `DELETE /api/likes/:id` - unlike a post
 ### `follows`
 * `POST /api/users/:user_id/follows` - follows another user
 * `DELETE /api/follows/:id` - unfollows a user
