@@ -86,7 +86,7 @@
   },
   errors: {
     session: ["Invalid Credentials"],
-    postForm: ["Caption body cannot be blank"],
+    post: ["Caption body cannot be blank"]
   },
   session: { currentUserId: 3 }
 }
