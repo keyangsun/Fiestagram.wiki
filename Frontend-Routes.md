@@ -11,7 +11,7 @@ A variable component is render depending on following defined routes:
   * `SessionForm`
 * `/signup`
   * `SessionForm`
-* `/feed`
+* `/home`
   * `PostIndex`
     * `PostIndexItems`
 * `/users/:userId`
