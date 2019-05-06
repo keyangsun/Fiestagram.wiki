@@ -1,5 +1,5 @@
  Welcome to the Fiestagram wiki! This is a clone of the instagram social media platform, where a user share posts, comment and like other's posts and follow other user.
-* [Live Link]()
+* [Live Link](https://fiestagram-ks.herokuapp.com/)
 
 # Fiestagram Design Documents
 * [MVP List](https://github.com/keyangsun/Fiestagram/wiki/MVP-List) 
