@@ -41,7 +41,7 @@
 
 * `user_id` references `users`
 * `post_id` references `posts`
-* index on `[user_id, photo_id], unique: true`
+* index on `[user_id, post_id], unique: true`
 
 ### `Follows`
 
