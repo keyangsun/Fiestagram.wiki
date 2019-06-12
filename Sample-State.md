@@ -81,9 +81,6 @@
       }
     }
   },
-  ui: {
-    loading: true
-  },
   errors: {
     session: ["Invalid Credentials"],
     post: ["Caption body cannot be blank"]
