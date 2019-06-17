@@ -23,6 +23,6 @@ A variable component is render depending on following defined routes:
 * `/posts/new`
   * `PostForm`
 * `/posts/:postId`
-  * `PostShow` - Modal
+  * `PostShow`
 * `/posts/:postId/edit`
   * `PostForm` 
