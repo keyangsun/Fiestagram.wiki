@@ -3,6 +3,7 @@
 
 ## API Endpoints
 ### `users`
+* `GET /api/search/:username`
 * `GET /api/users`  
 * `POST /api/users` - sign up
 * `PATCH /api/users/:id` - editing user bio or email
